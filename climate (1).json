@@ -1,0 +1,47 @@
+{
+  "New item": {
+    "name": "Climate Change Impact on Agriculture using AI",
+    "description": "An AI-based system that analyzes climate change data such as temperature, rainfall, and CO2 levels to understand its impact on agriculture and provide predictions and crop recommendations.",
+    "version": "1.0.0",
+    "author": "Shrujitha K.G",
+    "domain": "Agriculture",
+    "technologies": [
+      "LangFlow",
+      "IBM watsonx.ai",
+      "IBM Granite Models",
+      "RAG",
+      "FAISS/Chroma Vector Database"
+    ],
+    "features": [
+      "Climate data analysis",
+      "Impact assessment on agriculture",
+      "Future climate prediction",
+      "Crop recommendation",
+      "Risk alerts"
+    ],
+    "dataset": {
+      "type": "Climate Dataset",
+      "attributes": [
+        "Temperature",
+        "Rainfall",
+        "CO2 Levels",
+        "Humidity",
+        "Environmental Factors"
+      ]
+    },
+    "workflow": [
+      "Input climate dataset",
+      "Data preprocessing",
+      "AI analysis using Granite model",
+      "Prediction generation",
+      "Recommendation output"
+    ],
+    "future_scope": [
+      "IoT integration",
+      "Real-time weather API",
+      "Mobile application",
+      "Multilingual support",
+      "Pest detection system"
+    ]
+  }
+}
